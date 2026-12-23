@@ -13,15 +13,16 @@
 <p>Shorts es una app personal que sube vídeos al canal de YouTube Fun and Learn. La usa solo el titular del canal.</p>
 
 <h2>Datos de Google a los que accede</h2>
-<p>La app pide un único permiso, subir vídeos a YouTube (<code>https://www.googleapis.com/auth/youtube.upload</code>). Con él recibe:</p>
+<p>La app pide un único permiso, administrar la cuenta de YouTube (<code>https://www.googleapis.com/auth/youtube</code>). Lo usa solo para subir vídeos y añadirlos a una playlist del canal. Con él recibe:</p>
 <ul>
-<li>una clave de acceso que permite subir vídeos al canal;</li>
-<li>la respuesta de YouTube a cada subida: el identificador del vídeo, su estado y el nombre del canal.</li>
+<li>una clave de acceso a la cuenta de YouTube;</li>
+<li>la respuesta de YouTube a cada subida: el identificador del vídeo, su estado y el nombre del canal;</li>
+<li>los nombres e identificadores de las playlists del canal.</li>
 </ul>
 <p>No accede al correo, los contactos, los archivos ni otros datos de la cuenta de Google.</p>
 
 <h2>Para qué los usa</h2>
-<p>Para subir los vídeos, comprobar que han llegado al canal correcto y llevar un registro de lo publicado. No los usa para nada más.</p>
+<p>Para subir los vídeos, comprobar que han llegado al canal correcto, llevar un registro de lo publicado e incluirlos en la playlist. No los usa para nada más.</p>
 
 <h2>Dónde se guardan</h2>
 <p>La clave de acceso se guarda en el ordenador del titular y, para las subidas automáticas, como secreto cifrado en GitHub, que ejecuta la app. El registro de vídeos publicados se guarda en un repositorio privado de GitHub. Las conexiones con Google van cifradas.</p>
