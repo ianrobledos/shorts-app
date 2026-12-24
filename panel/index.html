@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Panel de Shorts</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header>
+  <h1>Panel de Shorts</h1>
+  <p id="senal" role="status">Conectando…</p>
+  <button id="todo" hidden>Pausar todo</button>
+  <a id="chat" target="_blank" rel="noopener" hidden>Hablar con Claude</a>
+</header>
+<form id="entrada" hidden>
+  <h2>Conecta tu GitHub</h2>
+  <ol>
+    <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">la página de llaves de GitHub</a>.</li>
+    <li><b>Token name:</b> Panel. <b>Expiration:</b> la que prefieras.</li>
+    <li><b>Repository access:</b> Only select repositories → <b>fun-and-learn-shorts</b>.</li>
+    <li><b>Permissions</b> → Contents → <b>Read and write</b>. Nada más.</li>
+    <li>Pulsa Generate token, cópiala y pégala aquí.</li>
+  </ol>
+  <label for="llave">Llave de GitHub</label>
+  <input id="llave" type="password" autocomplete="off" spellcheck="false" required>
+  <button>Entrar</button>
+  <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
+</form>
+<main id="app" hidden>
+  <section id="lista" aria-label="Videos en curso"></section>
+  <section id="detalle" aria-label="Video elegido" hidden>
+    <div id="escenario">
+      <canvas id="mundo" hidden></canvas>
+      <p id="vacio"></p>
+      <p id="frase"></p>
+    </div>
+    <div id="mando">
+      <h2 id="titulo"></h2>
+      <p id="fresco" role="status"></p>
+      <div id="tiras">
+        <button id="reproducir">Pausar vista</button>
+        <div id="escenas"></div>
+      </div>
+      <div id="acciones">
+        <button id="pausa">Pausar video</button>
+        <button id="aprobar">Aprobar y seguir</button>
+        <button id="saltar">Saltar etapa</button>
+      </div>
+      <form id="corregir">
+        <label for="mensaje">Corregir</label>
+        <textarea id="mensaje" rows="3" maxlength="500" placeholder="Ej.: que el pez sea más grande"></textarea>
+        <button>Enviar corrección</button>
+      </form>
+      <p id="aviso" role="status"></p>
+      <ol id="guion"></ol>
+    </div>
+  </section>
+  <section aria-labelledby="h-historial">
+    <h2 id="h-historial">Historial</h2>
+    <div id="historial"></div>
+  </section>
+  <button id="salir">Quitar la llave de este navegador</button>
+</main>
+<script src="panel.js"></script>
+</body>
+</html>
