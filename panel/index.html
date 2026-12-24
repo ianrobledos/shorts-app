@@ -53,11 +53,19 @@
     <p id="ninguno" class="suave" hidden>Aquí verás cada video avanzar por sus etapas en cuanto empiece la tanda.</p>
     <ul id="lista" class="videos"></ul>
   </section>
-  <section aria-labelledby="h-historial">
-    <h2 id="h-historial">Historial</h2>
-    <ul id="hechos" class="hist"></ul>
-    <details id="d-reserva"><summary></summary><p class="suave">Se corrigen en la próxima tanda, antes de buscar temas nuevos.</p><ul class="hist"></ul></details>
+  <section aria-labelledby="h-repertorio">
+    <h2 id="h-repertorio">Repertorio</h2>
+    <div class="mapa" role="group" aria-label="Qué ver del repertorio">
+      <button data-ver="ideas"><span class="isla"><b></b></span>Ideas</button>
+      <button data-ver="guiones"><span class="isla"><b></b></span>Guiones</button>
+      <button data-ver="hechos"><span class="isla"><b></b></span>Videos</button>
+    </div>
+    <div data-lista="ideas"><p class="suave"></p><ul id="ideas" class="hist ideas"></ul></div>
+    <div data-lista="guiones">
+    <details id="d-reserva" open><summary></summary><p class="suave">Se corrigen en la próxima tanda, antes de buscar temas nuevos.</p><ul class="hist"></ul></details>
     <details id="d-fuera"><summary></summary><ul class="hist"></ul></details>
+    </div>
+    <ul id="hechos" class="hist" data-lista="hechos"></ul>
   </section>
 </main>
 
