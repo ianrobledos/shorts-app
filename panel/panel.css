@@ -40,6 +40,7 @@ main{display:grid;gap:34px}
 
 /* vídeos */
 .videos>li{border-bottom:2px solid var(--linea)}
+.tokens{padding:14px 18px;margin:12px 0 18px;background:var(--claro);border-radius:18px}.tokens dl{display:flex;flex-wrap:wrap;gap:10px 40px;margin:0}.tokens dt{font-size:14.5px;color:var(--suave)}.tokens dd{margin:0;font-size:20px;font-weight:800}.tokens p{font-size:14.5px;margin:8px 0 0}
 .trabajos{display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .trabajos>li{padding:20px 0 12px;border-bottom:2px solid var(--linea)}
 .trabajos h3{font-size:22px;margin-bottom:5px}.trabajos .paso{font-size:19px;font-weight:700;line-height:1.3;margin:10px 0 4px}

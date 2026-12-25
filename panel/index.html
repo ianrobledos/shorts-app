@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#38b6ff">
 <title>Panel de Shorts</title>
 <link rel="icon" href="img/claude.webp">
-<link rel="stylesheet" href="panel.css?v=ba99ad53c6">
+<link rel="stylesheet" href="panel.css?v=90bb6ce2e8">
 </head>
 <body>
 <header id="cielo" class="cielo vacio">
@@ -56,6 +56,7 @@
   </nav>
   <section data-lista="ahora" aria-labelledby="h-ahora">
     <h2 id="h-ahora">Ahora mismo</h2>
+    <div class="tokens"><dl><div><dt>Tokens usados</dt><dd id="uso-usado"></dd></div><div><dt>Se acaban (estimado)</dt><dd id="uso-acaba"></dd></div><div><dt>Próximo reinicio</dt><dd id="uso-reinicio"></dd></div></dl><p id="uso-nota" class="suave"></p></div>
     <p id="ahora-vacio" class="suave" hidden>Claude no está trabajando en nada ahora.</p>
     <ul id="ahora-lista" class="trabajos"></ul>
   </section>
@@ -121,6 +122,6 @@
   <p>Tu llave de GitHub está guardada solo en este navegador. Si la quitas, tendrás que pegarla otra vez para entrar. Los videos se siguen haciendo igual.</p>
   <div class="seg"><button id="cerrar">Volver al panel</button><button id="salir" class="peligro">Quitar la llave</button></div>
 </dialog>
-<script src="panel.js?v=ba99ad53c6"></script>
+<script src="panel.js?v=90bb6ce2e8"></script>
 </body>
 </html>
