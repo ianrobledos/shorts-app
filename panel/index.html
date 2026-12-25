@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; frame-src https://www.youtube-nocookie.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; frame-src https://www.youtube-nocookie.com">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#38b6ff">
 <title>Panel de Shorts</title>
 <link rel="icon" href="img/claude.webp">
-<link rel="stylesheet" href="panel.css">
+<link rel="stylesheet" href="panel.css?v=e0942493d1">
 </head>
 <body>
 <header id="cielo" class="cielo vacio">
@@ -117,10 +117,10 @@
 
 <dialog id="ventana" aria-labelledby="h-ajustes">
   <h2 id="h-ajustes">Ajustes</h2>
-  <p id="datos" class="suave"></p>
+  <ul id="datos" class="datos"></ul>
   <p>Tu llave de GitHub está guardada solo en este navegador. Si la quitas, tendrás que pegarla otra vez para entrar. Los videos se siguen haciendo igual.</p>
   <div class="seg"><button id="cerrar">Volver al panel</button><button id="salir" class="peligro">Quitar la llave</button></div>
 </dialog>
-<script src="panel.js"></script>
+<script src="panel.js?v=e0942493d1"></script>
 </body>
 </html>

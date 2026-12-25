@@ -115,6 +115,7 @@ summary{padding:14px 0;font-weight:700;cursor:pointer}
 .hoja ol{padding-left:22px;display:grid;gap:8px}.hoja label{font-weight:700}.hoja .principal{justify-self:start}
 dialog{border:0;border-radius:20px;padding:26px;max-width:min(460px,calc(100vw - 32px));color:inherit}
 dialog::backdrop{background:#0c1445b3}dialog p{margin-top:12px}dialog .seg{justify-content:space-between;margin-top:18px}
+.datos{display:grid;gap:8px;margin-top:12px}
 .peligro{color:var(--error)}
 
 @media(min-width:900px){
