@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#38b6ff">
 <title>Panel de Shorts</title>
 <link rel="icon" href="img/claude.webp">
-<link rel="stylesheet" href="panel.css?v=6ddc0bf864">
+<link rel="stylesheet" href="panel.css?v=cc625af617">
 </head>
 <body>
 <header id="cielo" class="cielo vacio">
@@ -50,6 +50,7 @@
 <main id="app" hidden>
   <nav class="mapa" aria-label="Partes del panel">
     <button data-ver="ahora"><span class="isla"><b></b></span>Ahora</button>
+    <button data-ver="plan"><span class="isla"><b></b></span>Plan</button>
     <button data-ver="videos"><span class="isla"><b></b></span>Videos</button>
     <button data-ver="ideas"><span class="isla"><b></b></span>Ideas</button>
     <button data-ver="guiones"><span class="isla"><b></b></span>Guiones</button>
@@ -60,6 +61,22 @@
     <p id="ahora-vacio" class="suave" hidden>Claude no está trabajando en nada ahora.</p>
     <ul id="ahora-lista" class="trabajos"></ul>
   </section>
+  <div data-lista="plan">
+    <section aria-labelledby="h-plan">
+      <h2 id="h-plan">Plan</h2>
+      <p id="plan-vacio" class="suave">Aquí verás el calendario cuando se publique el plan.</p>
+      <div id="plan-resumen" class="tokens" hidden></div>
+      <ul id="plan-dias" class="cal"></ul>
+    </section>
+    <section id="s-faltan" aria-labelledby="h-faltan" hidden>
+      <h2 id="h-faltan">Qué falta</h2>
+      <ul id="faltan" class="hist"></ul>
+    </section>
+    <section id="s-limites" aria-labelledby="h-limites" hidden>
+      <h2 id="h-limites">Límites</h2>
+      <ul id="limites" class="datos"></ul>
+    </section>
+  </div>
   <div data-lista="videos">
     <section id="s-episodios" aria-labelledby="h-episodios">
       <h2 id="h-episodios">Episodios del pueblo</h2>
@@ -69,6 +86,10 @@
       <h2 id="h-hoy">Videos de hoy</h2>
       <p id="ninguno" class="suave" hidden>Aquí verás cada video avanzar por sus etapas en cuanto empiece la tanda.</p>
       <ul id="lista" class="videos"></ul>
+    </section>
+    <section id="s-proximos" aria-labelledby="h-proximos" hidden>
+      <h2 id="h-proximos">Videos de próximas fechas</h2>
+      <ul id="proximos" class="cal"></ul>
     </section>
     <section aria-labelledby="h-hechos">
       <h2 id="h-hechos">Videos anteriores</h2>
@@ -122,6 +143,6 @@
   <p>Tu llave de GitHub está guardada solo en este navegador. Si la quitas, tendrás que pegarla otra vez para entrar. Los videos se siguen haciendo igual.</p>
   <div class="seg"><button id="cerrar">Volver al panel</button><button id="salir" class="peligro">Quitar la llave</button></div>
 </dialog>
-<script src="panel.js?v=6ddc0bf864"></script>
+<script src="panel.js?v=cc625af617"></script>
 </body>
 </html>
