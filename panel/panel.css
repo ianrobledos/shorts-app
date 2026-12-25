@@ -40,6 +40,14 @@ main{display:grid;gap:44px}
 
 /* vídeos */
 .videos>li{border-bottom:2px solid var(--linea)}
+.trabajos{display:grid;gap:0 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.trabajos>li{padding:20px 0 12px;border-bottom:2px solid var(--linea)}
+.trabajos h3{font-size:22px;margin-bottom:5px}.trabajos .paso{font-size:19px;font-weight:700;line-height:1.3;margin:10px 0 4px}
+.trabajos a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.trabajos details{border:0;margin:0}.trabajos summary{padding:0;line-height:44px}
+.trabajos ol{padding:0 0 8px;list-style:none}.trabajos ol li{padding:4px 0}
+.trabajos [data-estado="hecho"]{color:var(--listo)}.trabajos [data-estado="curso"]{color:var(--curso);font-weight:700}
+.trabajos [data-estado="falta"]{color:var(--suave)}
 .vid{width:100%;display:grid;grid-template-columns:76px 1fr;gap:4px 16px;padding:20px 0;align-items:start}
 .mini{width:76px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:linear-gradient(#38b6ff,#c9f2ff 72%,#6fd64a 72%);font:400 13px/1.05 Lilita,system-ui;padding:9px 8px;overflow-wrap:anywhere}
 .mini.con{padding:0}.mini img,.sin img{width:100%;height:100%;display:block;object-fit:cover}
