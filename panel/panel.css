@@ -33,7 +33,7 @@ a{color:inherit;text-underline-offset:4px}
 .barra :focus-visible{outline-color:#fff}
 
 main,.hoja{max-width:1220px;margin:auto;padding:30px 20px 60px}
-main{display:grid;gap:44px}
+main{display:grid;gap:34px}
 .principal{background:var(--sol);font:400 22px Lilita,system-ui;text-align:center;border-radius:14px;min-height:58px;padding:0 30px;box-shadow:0 5px 0 #c98f00}
 .principal:active{transform:translateY(3px);box-shadow:0 2px 0 #c98f00}
 .principal:disabled{background:var(--linea);box-shadow:none;transform:none;opacity:1}
@@ -81,11 +81,13 @@ main{display:grid;gap:44px}
 .corr button{font-weight:800;color:var(--curso)}
 textarea,input{font:inherit;color:inherit;width:100%;border:2px solid #7f93b8;border-radius:9px;padding:10px 12px;background:#fff;resize:vertical}
 
-/* repertorio: tres islas en el mismo camino que siguen los vídeos */
-.mapa{position:relative;display:grid;grid-template-columns:repeat(3,1fr);max-width:640px;margin-top:14px}
-.mapa::before{content:"";position:absolute;left:17%;right:17%;top:30px;border-top:4px dotted var(--listo)}
+/* pestañas: cuatro islas en el mismo camino que siguen los vídeos */
+.mapa{position:relative;display:grid;grid-template-columns:repeat(4,1fr);max-width:640px}
+.mapa::before{content:"";position:absolute;left:12.5%;right:12.5%;top:30px;border-top:4px dotted var(--listo)}
 .mapa button{position:relative;display:grid;justify-items:center;gap:6px;font-weight:700;font-size:17px;padding-bottom:8px}
-.isla{width:92px;height:66px;display:inline-grid;place-items:start center;padding-top:9px;background:radial-gradient(50% 26px at 50% 26px,#d5e2f1 98%,#0000),#b5c6dc;border-radius:46px 46px 46px 46px/26px 26px 40px 40px}
+[data-lista]>section+section,#ideas-series>section+section,#ideas-series:not(:empty)+section{margin-top:44px}
+.enlaces{display:flex;flex-wrap:wrap;gap:0 28px}
+.isla{width:min(92px,100%);height:66px;display:inline-grid;place-items:start center;padding-top:9px;background:radial-gradient(50% 26px at 50% 26px,#d5e2f1 98%,#0000),#b5c6dc;border-radius:46px 46px 46px 46px/26px 26px 40px 40px}
 .isla b{font:400 30px/1 Lilita,system-ui}
 .mapa [aria-pressed=true]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .mapa [aria-pressed=true] .isla{background:radial-gradient(50% 26px at 50% 26px,#6fd64a 98%,#0000),#a9683c}

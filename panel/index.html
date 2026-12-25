@@ -48,29 +48,44 @@
 </form>
 
 <main id="app" hidden>
-  <section aria-labelledby="h-ahora">
+  <nav class="mapa" aria-label="Partes del panel">
+    <button data-ver="ahora"><span class="isla"><b></b></span>Ahora</button>
+    <button data-ver="videos"><span class="isla"><b></b></span>Videos</button>
+    <button data-ver="ideas"><span class="isla"><b></b></span>Ideas</button>
+    <button data-ver="guiones"><span class="isla"><b></b></span>Guiones</button>
+  </nav>
+  <section data-lista="ahora" aria-labelledby="h-ahora">
     <h2 id="h-ahora">Ahora mismo</h2>
     <p id="ahora-vacio" class="suave" hidden>Claude no está trabajando en nada ahora.</p>
     <ul id="ahora-lista" class="trabajos"></ul>
   </section>
-  <section aria-labelledby="h-hoy">
-    <h2 id="h-hoy">Videos de hoy</h2>
-    <p id="ninguno" class="suave" hidden>Aquí verás cada video avanzar por sus etapas en cuanto empiece la tanda.</p>
-    <ul id="lista" class="videos"></ul>
-  </section>
-  <section aria-labelledby="h-repertorio">
-    <h2 id="h-repertorio">Repertorio</h2>
-    <div class="mapa" role="group" aria-label="Qué ver del repertorio">
-      <button data-ver="ideas"><span class="isla"><b></b></span>Ideas</button>
-      <button data-ver="guiones"><span class="isla"><b></b></span>Guiones</button>
-      <button data-ver="hechos"><span class="isla"><b></b></span>Videos</button>
-    </div>
-    <div data-lista="ideas"><p class="suave"></p><ul id="ideas" class="hist ideas"></ul></div>
-    <div data-lista="guiones">
+  <div data-lista="videos">
+    <section id="s-episodios" aria-labelledby="h-episodios">
+      <h2 id="h-episodios">Episodios del pueblo</h2>
+      <ul id="episodios" class="trabajos"></ul>
+    </section>
+    <section aria-labelledby="h-hoy">
+      <h2 id="h-hoy">Videos de hoy</h2>
+      <p id="ninguno" class="suave" hidden>Aquí verás cada video avanzar por sus etapas en cuanto empiece la tanda.</p>
+      <ul id="lista" class="videos"></ul>
+    </section>
+    <section aria-labelledby="h-hechos">
+      <h2 id="h-hechos">Videos anteriores</h2>
+      <ul id="hechos" class="hist"></ul>
+    </section>
+  </div>
+  <div data-lista="ideas">
+    <div id="ideas-series"></div>
+    <section aria-labelledby="h-ideas">
+      <h2 id="h-ideas">Datos curiosos</h2>
+      <p id="ideas-nota" class="suave"></p>
+      <ul id="ideas" class="hist ideas"></ul>
+    </section>
+  </div>
+  <section data-lista="guiones" aria-labelledby="h-guiones">
+    <h2 id="h-guiones">Guiones</h2>
     <details id="d-reserva" open><summary></summary><p class="suave">Se corrigen en la próxima tanda, antes de buscar temas nuevos.</p><ul class="hist"></ul></details>
     <details id="d-fuera"><summary></summary><ul class="hist"></ul></details>
-    </div>
-    <ul id="hechos" class="hist" data-lista="hechos"></ul>
   </section>
 </main>
 
