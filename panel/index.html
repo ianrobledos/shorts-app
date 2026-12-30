@@ -9,19 +9,20 @@
 <meta name="theme-color" content="#38b6ff">
 <title>Panel de Shorts</title>
 <link rel="icon" href="img/claude.webp">
-<link rel="stylesheet" href="panel.css?v=d0b4b1fa03">
+<link rel="stylesheet" href="panel.css?v=8f3617d558">
 </head>
 <body>
 <header id="cielo" class="cielo vacio">
   <div class="tope">
     <span>Panel de Shorts</span>
-    <button id="ajustes" hidden>Ajustes</button>
+    <div class="botones"><button id="actualizar" hidden>Actualizar</button><button id="ajustes" hidden>Ajustes</button></div>
   </div>
   <nav class="perfiles" aria-label="Nuestros perfiles">
     <a href="https://studio.youtube.com/channel/UCD7yuyFx7-P1GPs7dccbB2w" target="_blank" rel="noopener">YouTube</a>
     <a href="https://www.tiktok.com/tiktokstudio" target="_blank" rel="noopener">TikTok</a>
     <a href="https://www.instagram.com/accounts/insights/" target="_blank" rel="noopener">Instagram</a>
   </nav>
+  <p id="actualizado" role="status"></p>
   <div role="status">
     <h1 id="estado">Conectando</h1>
     <p id="explica"></p>
@@ -148,6 +149,6 @@
   <p>Tu llave de GitHub está guardada solo en este navegador. Si la quitas, tendrás que pegarla otra vez para entrar. Los videos se siguen haciendo igual.</p>
   <div class="seg"><button id="cerrar">Volver al panel</button><button id="salir" class="peligro">Quitar la llave</button></div>
 </dialog>
-<script src="panel.js?v=d0b4b1fa03"></script>
+<script src="panel.js?v=8f3617d558"></script>
 </body>
 </html>

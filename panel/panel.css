@@ -21,6 +21,9 @@ a{color:inherit;text-underline-offset:4px}
 .cielo.vacio{background:linear-gradient(#5fa8ff,#eaf6ff)}
 .cielo :focus-visible{outline-color:currentColor}
 .tope{display:flex;justify-content:space-between;align-items:center;font-weight:700;min-height:44px}
+.botones{display:flex;gap:18px}
+#actualizado{font-size:14.5px;font-weight:600;margin-top:6px;max-width:24em;position:relative;z-index:1}
+#actualizado:empty{display:none}
 .perfiles{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}
 .perfiles a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:#fff;color:var(--tinta);font-weight:700;text-decoration:none}
 .cielo h1{font-size:clamp(46px,14.2vw,92px);margin-top:8px;position:relative;z-index:1}
